@@ -1,0 +1,5 @@
+# dsf-eplo.org - all published pages may be crawled.
+User-agent: *
+Allow: /
+
+Sitemap: https://dsf-eplo.org/sitemap.txt
