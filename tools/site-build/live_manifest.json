@@ -1,67 +1,67 @@
 {
  "about": "Fingerprints of every file on the dsf-eplo.org host. The live files are the base of the site since 26 November 2026 (claude/Site_Live_Base_2026-11-26.md). Before patching a file, fetch it from the host with cache reload and compare its SHA-256 with this list: a mismatch means someone changed it outside the method. After each upload, update the entry.",
  "taken": "2026-11-26T07:52:21.425Z",
- "updated": "2026-12-21 (~07:00 Bangkok): FULL REBUILD after the 18 Dec 21:38 UTC bulk overwrite (old generator output synced with delete). 145 files uploaded through the panel from Chrome (no-cache on uploads), all 145 verified byte for byte. Base: Downloads/dsf-eplo-site_2026-12-07.zip + 13-18 Dec changes (site-incident-2026-12-18/rebuild.py, news3.py, council_pres.py). Council pages now carry the Leadership (Director + President Mensi) cards. Fonts/OFL/test.txt were identical and were not re-uploaded. Entries for all 145 files re-hashed. PREVIOUS: 2026-12-18 (~10:45 Bangkok): film files dsf-film-v736-* (clean encode, no C2PA box) uploaded by Claude via the panel; home pages point to them. 2026-12-17 (~11:45 Bangkok): film v7.3.5 (dsf-film-v735-*; files carry a C2PA uuid box added on download, media data identical). 2026-12-17 (~10:25 Bangkok): film <video> now uses src attribute + preload=metadata (Safari fix attempt). 2026-12-17 (~10:10 Bangkok): film v7.3.4 (dsf-film-v734-uk/en.mp4, uploaded by the Director); home pages point to it (they had pointed to v732, never on the host; v731 mp4 now 403 on host). 2026-12-14 (~12:30 Bangkok): home-page restructure, 69 pages re-uploaded (no-cache, verified byte for byte at upload): new news, legal-context, enquiry pages (x6 languages); Standard section moved into method pages; home pages keep hero, problem, film, services, start, engagement only, footer address cut; nav updated on all pages; about pages got Director/President layout CSS. Entries for these 69 files are NOT re-hashed here: re-hash from live before relying on them. 2026-12-14 (~10:55 Bangkok): hero loop enabled on phones too (Director). 2026-12-14 (~10:50 Bangkok): six about pages: 'EPLO Office in Ukraine' card (#eplo-ua, with Voloshyn photo and milestone timeline) removed; link to it in the 'Operations in Ukraine' card unlinked. 2026-12-14 (~10:45 Bangkok): film v7.3.1 (no fiction label burned in or as first subtitle cue; AAC 48 kHz stereo) and 6 VTT uploaded by the Director; home pages point to v731, hero loop lists MP4 before WebM. 2026-12-14 (~09:50 Bangkok): newsletter-2026-12.html (No. 3) added and newsletter.html lists it; 26 pages renamed Project Office -> Administrative Office in six languages (about, consultation, council, privacy-enquiries x6; observatory EN/UK); all uploaded with no-cache and checked byte for byte. NOTE: most other entries predate 6 Dec re-uploads and no longer match the host; re-hash before relying on them. 2026-12-13 (~22:55 Bangkok): film v7.3 media (UK/EN films, hero loop webm/mp4, poster, 6 VTT) uploaded by the Director; six home pages patched (hero video loop on desktop, new film with 6 subtitle tracks, transcript, disclosure, CTA) and uploaded with no-cache. Other home-page changes made after 6 Dec outside the method (per-language v6 film) were the base. 2026-12-06 (last upload ~11:40 Bangkok): all 72 pages re-uploaded after the home-page restructure, the site-wide rename Observatory -> Case studies and the header colour of 'An Institute by'; verified byte for byte | 21 Dec 2026 later: banners 2-4 re-made from Unsplash; Voloshyn card removed from About leadership; President Mensi first then Director Paziuk on about and council (all 6 languages); hashes re-taken from live. | 21 Dec 2026: Co-Chairs section removed from council pages (6 languages), re-hashed.",
+ "updated": "2026-12-21 (~07:00 Bangkok): FULL REBUILD after the 18 Dec 21:38 UTC bulk overwrite (old generator output synced with delete). 145 files uploaded through the panel from Chrome (no-cache on uploads), all 145 verified byte for byte. Base: Downloads/dsf-eplo-site_2026-12-07.zip + 13-18 Dec changes (site-incident-2026-12-18/rebuild.py, news3.py, council_pres.py). Council pages now carry the Leadership (Director + President Mensi) cards. Fonts/OFL/test.txt were identical and were not re-uploaded. Entries for all 145 files re-hashed. PREVIOUS: 2026-12-18 (~10:45 Bangkok): film files dsf-film-v736-* (clean encode, no C2PA box) uploaded by Claude via the panel; home pages point to them. 2026-12-17 (~11:45 Bangkok): film v7.3.5 (dsf-film-v735-*; files carry a C2PA uuid box added on download, media data identical). 2026-12-17 (~10:25 Bangkok): film <video> now uses src attribute + preload=metadata (Safari fix attempt). 2026-12-17 (~10:10 Bangkok): film v7.3.4 (dsf-film-v734-uk/en.mp4, uploaded by the Director); home pages point to it (they had pointed to v732, never on the host; v731 mp4 now 403 on host). 2026-12-14 (~12:30 Bangkok): home-page restructure, 69 pages re-uploaded (no-cache, verified byte for byte at upload): new news, legal-context, enquiry pages (x6 languages); Standard section moved into method pages; home pages keep hero, problem, film, services, start, engagement only, footer address cut; nav updated on all pages; about pages got Director/President layout CSS. Entries for these 69 files are NOT re-hashed here: re-hash from live before relying on them. 2026-12-14 (~10:55 Bangkok): hero loop enabled on phones too (Director). 2026-12-14 (~10:50 Bangkok): six about pages: 'EPLO Office in Ukraine' card (#eplo-ua, with Voloshyn photo and milestone timeline) removed; link to it in the 'Operations in Ukraine' card unlinked. 2026-12-14 (~10:45 Bangkok): film v7.3.1 (no fiction label burned in or as first subtitle cue; AAC 48 kHz stereo) and 6 VTT uploaded by the Director; home pages point to v731, hero loop lists MP4 before WebM. 2026-12-14 (~09:50 Bangkok): newsletter-2026-12.html (No. 3) added and newsletter.html lists it; 26 pages renamed Project Office -> Administrative Office in six languages (about, consultation, council, privacy-enquiries x6; observatory EN/UK); all uploaded with no-cache and checked byte for byte. NOTE: most other entries predate 6 Dec re-uploads and no longer match the host; re-hash before relying on them. 2026-12-13 (~22:55 Bangkok): film v7.3 media (UK/EN films, hero loop webm/mp4, poster, 6 VTT) uploaded by the Director; six home pages patched (hero video loop on desktop, new film with 6 subtitle tracks, transcript, disclosure, CTA) and uploaded with no-cache. Other home-page changes made after 6 Dec outside the method (per-language v6 film) were the base. 2026-12-06 (last upload ~11:40 Bangkok): all 72 pages re-uploaded after the home-page restructure, the site-wide rename Observatory -> Case studies and the header colour of 'An Institute by'; verified byte for byte | 21 Dec 2026 later: banners 2-4 re-made from Unsplash; Voloshyn card removed from About leadership; President Mensi first then Director Paziuk on about and council (all 6 languages); hashes re-taken from live. | 21 Dec 2026: Co-Chairs section removed from council pages (6 languages), re-hashed. | 25 Dec 2026, about 15:54 Bangkok: Portico logo upload, 93 pages and dsf-share-portico.webp re-hashed and verified live; home pages now recorded with film v737 and hero loop v74.",
  "source": "https://dsf-eplo.org/",
  "files": {
   "about-de.html": {
-   "bytes": 489967,
-   "sha256": "3fd87c4007075ce0d713a60d2f3a4b337b775b9b8e77c7838cc5b98da0d6c244",
+   "bytes": 447869,
+   "sha256": "0b15df4766580fe0bd6bf93e246e952858a35f6685e7659b5d20d7c4f2b42124",
    "cache_control": "no-cache"
   },
   "about-el.html": {
-   "bytes": 504384,
-   "sha256": "774367ab0b186db19fd99b3f75f9514556a1e72f4dd359e25c37b6531dc214da",
+   "bytes": 462059,
+   "sha256": "4b3b955c6061ce8721e01e2a0bc44da07f0a6203f8c17bd57ed10328664f2401",
    "cache_control": "no-cache"
   },
   "about-es.html": {
-   "bytes": 490040,
-   "sha256": "9e85e9554674ed88956fa91a607c3af1f89da6e0107b7a701c2d1c7cf68f49d8",
+   "bytes": 447962,
+   "sha256": "fb034fe25bf3556d5c46bcf7826e40b0dad681ea790d31cd7c85dd7c4cd52598",
    "cache_control": "no-cache"
   },
   "about-fr.html": {
-   "bytes": 490869,
-   "sha256": "6f9efbd5c6ff4a93e0e8b91ea3e1375f6c8ea798df9becdb7a8638d165cf76fa",
+   "bytes": 448778,
+   "sha256": "dd81726d79d045a5b9f8c9e233d0d2008d3ee5c326ee62e868973134a33d76f6",
    "cache_control": "no-cache"
   },
   "about-uk.html": {
-   "bytes": 502041,
-   "sha256": "e2a3f5cb3db6b55864b888831f39a2ea8c0ae196df06f44ef849a958eff8e20f",
+   "bytes": 459781,
+   "sha256": "22c358b841c4eb140609b95486ee095a51e8521ce4e7517e2bcc027a183f9afe",
    "cache_control": "no-cache"
   },
   "about.html": {
-   "bytes": 487755,
-   "sha256": "6c4d7876569d324f9af00841b8943fc23e22025cabd5b13b76293f85444093c9",
+   "bytes": 445704,
+   "sha256": "e09df26958102eff6e1bb20e65209a70f8ca10ff26ff61632bce7e68abdd97ee",
    "cache_control": "no-cache"
   },
   "consultation-de.html": {
-   "bytes": 387427,
-   "sha256": "768694712cbfbfcca4ca2666843b6a8b924d248a432a2da219134c81e0386749",
+   "bytes": 374976,
+   "sha256": "af2bfda40bcc8a82a5e9d2808d83ff1f89b322e7a6fa39d88f096938fa6a4ad0",
    "cache_control": "no-cache"
   },
   "consultation-el.html": {
-   "bytes": 565977,
-   "sha256": "0e3cff4e10b07d6075eb2f6f2f2d70b52d94663507e836cd3478c40967e310bd",
+   "bytes": 553526,
+   "sha256": "f7e5c555ea56300be21459c6163b4f45955bc45e5949d780ff16975a3c1c614b",
    "cache_control": "no-cache"
   },
   "consultation-es.html": {
-   "bytes": 386485,
-   "sha256": "b145b458d859df50337ff6c9519733990b24bb0e0484cfc774c14f33c032a68a",
+   "bytes": 374034,
+   "sha256": "874402932c3b54eaf7bef1048cd97c47b0496be872516991cb7f83c812ecc474",
    "cache_control": "no-cache"
   },
   "consultation-fr.html": {
-   "bytes": 388014,
-   "sha256": "1d2e4750a67f230a3e0d6c0cb5a586f7d145f24fcd8d9e4a18ea3b010b310ed2",
+   "bytes": 375563,
+   "sha256": "ab5bf9f6861ec18c4b6a1db3b4be2bdc346d8829821614ca5ed92b4e9b7e7fb9",
    "cache_control": "no-cache"
   },
   "consultation-uk.html": {
-   "bytes": 646171,
-   "sha256": "78388f9af5ae77ac293c87e5fd09f4bb5187d432d266134c39857579fcf17db1",
+   "bytes": 633720,
+   "sha256": "4e0480f57707f9d55e1572af3eae15a06d17614625643962e6a4af7311ba3f41",
    "cache_control": "no-cache"
   },
   "consultation.html": {
-   "bytes": 385598,
-   "sha256": "bffe74702f70250db9581357771557c0dd0c779d99f8bb584a00c7058d7b431e",
+   "bytes": 373147,
+   "sha256": "2a25085d112b0f369912a3fe059af5b2ad4fd62b5b3bd0cd1e3974b6c4c202e2",
    "cache_control": "no-cache"
   },
   "consultation_1.html": {
@@ -70,78 +70,78 @@
    "cache_control": "no-cache"
   },
   "council-de.html": {
-   "bytes": 83393,
-   "sha256": "bbb0453f70bc79c97b071d5bda9057da8db214e4b9626aa603e34f2407243d45",
+   "bytes": 70942,
+   "sha256": "4b7fe9c7662ec2a1569207e0b31f7ed4d4a59d95cd33f1e7adf568c1a55fc9cc",
    "cache_control": "no-cache"
   },
   "council-el.html": {
-   "bytes": 89012,
-   "sha256": "48ff8fd7fadd2637011d75e158296f538807f48445a3b391892cc276bc8ba23a",
+   "bytes": 76561,
+   "sha256": "062daa1c4ee52095a1d75365fc89aa4b1977fcc41b9e1f64d7ecfeff5413f55d",
    "cache_control": "no-cache"
   },
   "council-es.html": {
-   "bytes": 83575,
-   "sha256": "67a9f4486b44077ceb82f5bb0870991e802b21b262955e62a1aed17104b1ec3f",
+   "bytes": 71124,
+   "sha256": "173a57458ad747d942630afb17120889091df7271d191643afe6ae7c9efd0e3b",
    "cache_control": "no-cache"
   },
   "council-fr.html": {
-   "bytes": 83496,
-   "sha256": "99e67666e2060a083a5c50af121abc752f79da530ed7dd98d36d032a55424581",
+   "bytes": 71045,
+   "sha256": "099144fad9a744d59fefcfa638011528bbab487b7b35008c6a3868581c85494a",
    "cache_control": "no-cache"
   },
   "council-uk.html": {
-   "bytes": 88545,
-   "sha256": "7bd4c83fb53771cc1fe8cb550b4c01d4f5135c08d3864dfbd05353e469fa553a",
+   "bytes": 76094,
+   "sha256": "7b803de29145221a9fa634eda0a38b4396320dbdd821238e11547adb9ba24ab9",
    "cache_control": "no-cache"
   },
   "council.html": {
-   "bytes": 83081,
-   "sha256": "ad164103836c35b15d0e6b2402f60da1586620236b6aed60a2e15333ddbbd2f1",
+   "bytes": 70630,
+   "sha256": "9523b65d6c48a916ae183cfd764770f88a7c18146e41ef16fa67027b835c3a5a",
    "cache_control": "no-cache"
   },
   "course-foundations.html": {
-   "bytes": 97417,
-   "sha256": "6328d1d85da3deba2994e7b3ddc8690bd9d173d8d284192d9562a21898448e80",
+   "bytes": 84966,
+   "sha256": "ea2adacb164c2d7beca61364c3416d4672dcb295410f3ac48b0632b4e1fa25fc",
    "cache_control": "no-cache"
   },
   "course-practitioner.html": {
-   "bytes": 100269,
-   "sha256": "fc4024cd3ec1c1628023ff0e256f04c95310fcd6ec2891f1e98af388f1c69e37",
+   "bytes": 87818,
+   "sha256": "de14b149449d81aebd8f4cc79592e83557af76479eb925ea19fd04f70e89e26e",
    "cache_control": "no-cache"
   },
   "courses-de.html": {
-   "bytes": 102795,
-   "sha256": "40e18d160e749ace837b839d3f5c8bcb4da898e95617b277c7ddf3b80b4401eb",
+   "bytes": 90344,
+   "sha256": "0683d46ae552d1fdb1f6115cd7fb1b81dfb1dfa3d13fe048291d78a57d58a5cc",
    "cache_control": "no-cache"
   },
   "courses-el.html": {
-   "bytes": 108074,
-   "sha256": "712e27ae3bf840fcdac7134559c74916a7da6b648db9f1b5f49a8a75b01d8d6c",
+   "bytes": 95623,
+   "sha256": "7ad7eeee3ac23739836af3e334776c68136c33d340f8b47d4ea19b9be94731f5",
    "cache_control": "no-cache"
   },
   "courses-es.html": {
-   "bytes": 103010,
-   "sha256": "ddf1f4f3ab48a684ddba497d687c64aadbc9f80a9cb2710f437cfcb5d4b771d3",
+   "bytes": 90559,
+   "sha256": "cfdb3917ea38e367557de6ba6283a6d565915cf2d2101bc6f0633db2936081a7",
    "cache_control": "no-cache"
   },
   "courses-fr.html": {
-   "bytes": 103012,
-   "sha256": "e1fccbb910e3a64ed7e036f1a301d067a02c32eebcc5a924f66b38df93a7a6df",
+   "bytes": 90561,
+   "sha256": "1afb1bc1c4a6e497a3fbd238e48cf47f4a1217a43327357a734c2f8db435b121",
    "cache_control": "no-cache"
   },
   "courses-uk.html": {
-   "bytes": 106923,
-   "sha256": "4e26149b7d6eaad3e6d40157a7e916ea6300b9eb5413bae5175de4c0338bf65e",
+   "bytes": 94472,
+   "sha256": "93de65d2f18ab8258358cc13c6d3f43d9c650adf6727b7c3d1e48cd3c424d59c",
    "cache_control": "no-cache"
   },
   "courses.html": {
-   "bytes": 101840,
-   "sha256": "6a8957392568b58c0683bcd0882b941f439eaade24b4814ec4e29f3202ce72c6",
+   "bytes": 89389,
+   "sha256": "d03c4cd9ae160acb02d6dacab6adfa03f9411db02ffe7496d6c77807af3ff5a7",
    "cache_control": "no-cache"
   },
   "de.html": {
-   "bytes": 138401,
-   "sha256": "c7f8bfea25c6c0902699c1dd87fea5de17f3329b2b4f18861e15ebf732a3bdc2",
+   "bytes": 125946,
+   "sha256": "9a17967b815e882deb18a6f6d19272b1bdece4a0706f040c2892681a1fb5c40a",
    "cache_control": "no-cache"
   },
   "DPL_Standard_Consultation_Draft_v1.0_DE.pdf": {
@@ -261,48 +261,48 @@
    "note": "NOT ON HOST since the 18 Dec 21:38 UTC overwrite (deleted); not restored"
   },
   "el.html": {
-   "bytes": 151354,
-   "sha256": "14ed0e649680f7c2f522e980b758106477d8aa011e7ca136c357223289161429",
+   "bytes": 138899,
+   "sha256": "782b86295dd8d6aa146af6d3856f8dc413197e5f2ddd6ea01a3988fc013ae9b5",
    "cache_control": "no-cache"
   },
   "es.html": {
-   "bytes": 138373,
-   "sha256": "1e9bcd588bba66d073f28433ae77fc2812fdd35951a6c871f349e9dfda6a997a",
+   "bytes": 125918,
+   "sha256": "e67c442f69a832a777e33e91ccb8215bdc3d55d3c1d5ffad17be79d123b1ebf9",
    "cache_control": "no-cache"
   },
   "fr.html": {
-   "bytes": 139210,
-   "sha256": "8a8b4ddb0d79de7564bf85e4d19e7d4db23b6f60d65a08bed5eb610dfc47039f",
+   "bytes": 126755,
+   "sha256": "23acd8d9a7b49aeff916e72b5c0882e2847431beaae2d909e0e74f01461eb415",
    "cache_control": "no-cache"
   },
   "full-assessment-de.html": {
-   "bytes": 107990,
-   "sha256": "c421b16a32dfdeb06b1517212c2c462ed0470c8c301ba20116880315011693c6",
+   "bytes": 95539,
+   "sha256": "96119d2b70b2a598aa4223da745a636dd6c45427b8d0360191d2cfa12f619d32",
    "cache_control": "no-cache"
   },
   "full-assessment-el.html": {
-   "bytes": 116648,
-   "sha256": "e19387261bf67d77678e9fceba92b5af4f4860cac9b828430e59f803c28ff640",
+   "bytes": 104197,
+   "sha256": "8a525f7c345b9e328925b2c8e22941c10ce7088362d26629dd55d735190bd6e8",
    "cache_control": "no-cache"
   },
   "full-assessment-es.html": {
-   "bytes": 107838,
-   "sha256": "515e68588a816eedeb50224336d4b98bcb91926f67ede714fc826d39a6cba275",
+   "bytes": 95387,
+   "sha256": "e00dbfd27c6bda1e0b23861eed0d394745d9be7000e4d216ce4d6c21f2abf5e2",
    "cache_control": "no-cache"
   },
   "full-assessment-fr.html": {
-   "bytes": 108295,
-   "sha256": "d5fea9c2127be761d98f51ab0eecd387bee00f23b713b2decaf1ba0c9bd97d85",
+   "bytes": 95844,
+   "sha256": "ecdcbc95a353db502a5930a9b54708c4bc4227d0621424f230e949771c6d1cbe",
    "cache_control": "no-cache"
   },
   "full-assessment-uk.html": {
-   "bytes": 115048,
-   "sha256": "488e2adbba40a5e801b5ce1713445da409ba769d217c20293cfcfd2f3cf7c862",
+   "bytes": 102597,
+   "sha256": "116b756687bfa850ed98c1083a40a608857954a1f076b64e9772b5790d26deda",
    "cache_control": "no-cache"
   },
   "full-assessment.html": {
-   "bytes": 106148,
-   "sha256": "168ba19991f1bb5d89dcbf330e5e054322a53523068ca5fbe5631601a51b808c",
+   "bytes": 93697,
+   "sha256": "a2a89be364f22d2f2317120a0da1fdd3cba2376ed619578af81519941aa7ae4c",
    "cache_control": "no-cache"
   },
   "google327cead4dc0e2390.html": {
@@ -376,63 +376,63 @@
    "cache_control": "no-cache"
   },
   "index.html": {
-   "bytes": 135130,
-   "sha256": "8aba9b8270038b32db8b600de40899029e1de3bd45fec5c3d6f7714ced4f7006",
+   "bytes": 122675,
+   "sha256": "011a8fbdfae481c9058c95053a73b517048311aac4e6ff22b75b47beb255ba4f",
    "cache_control": "no-cache"
   },
   "method-de.html": {
-   "bytes": 190248,
-   "sha256": "ef7caf377bf194490de45f0ce19f9d9fd07e6c18f01f3869beaf191915e10b46",
+   "bytes": 177797,
+   "sha256": "c345b1996c3ddf905886d748a181365e6e051577e631d67fb96cadd42879b4cf",
    "cache_control": "no-cache"
   },
   "method-el.html": {
-   "bytes": 201768,
-   "sha256": "7c0ca76cf32f71ce2dc5ca699230ad2ebc1c50702276984276552491d7981cdc",
+   "bytes": 189317,
+   "sha256": "353302414ec0f18b21a80093e158d45026c9e2fc7515c033ba2f9e13affd4d8b",
    "cache_control": "no-cache"
   },
   "method-es.html": {
-   "bytes": 189739,
-   "sha256": "5ddc4184163499962bdd028725657c793aec6155914c7da5000a7bc1142eb9fe",
+   "bytes": 177288,
+   "sha256": "2ecd0ae1d360a0151c14e5fea1d35c622429272ad9e3795684e20f9e2db7a170",
    "cache_control": "no-cache"
   },
   "method-fr.html": {
-   "bytes": 190595,
-   "sha256": "b8b4f6bbda71f23d0140eedfa277ba22aa47d47af8a2b476a531b54f475e2749",
+   "bytes": 178144,
+   "sha256": "6161882fe16f440e0fd9539c9aa6815f2163e698f5e40faa723c84179a0786a1",
    "cache_control": "no-cache"
   },
   "method-uk.html": {
-   "bytes": 199424,
-   "sha256": "9e8541154c6ddf55c8751e7e6937fd415cc3cc73bb2e6eed4b8a394bf3b2b1b8",
+   "bytes": 186973,
+   "sha256": "5f8d8cf45bc732695be6530ad00b9a33ebdca5f7bfdfb5d9e310908817954ecd",
    "cache_control": "no-cache"
   },
   "method.html": {
-   "bytes": 188026,
-   "sha256": "cd5c07fb10ce14d1645074dd6c9d81029b455d15e91cbb221458150a1b6faa9a",
+   "bytes": 175575,
+   "sha256": "8bb5d54915a7bd076196ee5e3836d977aacb41baad3839be6096768ad11fd412",
    "cache_control": "no-cache"
   },
   "newsletter-2026-10.html": {
-   "bytes": 383643,
-   "sha256": "0e5aafcc4de3346933e06cae97c0da84a3ec47aeb74df3faced5280a09747a89",
+   "bytes": 376153,
+   "sha256": "caf5c4ea14fbd4267e0bc9eee85bf913525788b885f34395bbd4145785caf3f9",
    "cache_control": "no-cache"
   },
   "newsletter-2026-11.html": {
-   "bytes": 377731,
-   "sha256": "9b38be096cbbd473e4bb944b31a2701b524ea4ec0ba899abe43ba08039fb68f0",
+   "bytes": 370241,
+   "sha256": "49a2f84e1f11cf5e5e8ed669a6cda8fd4d4753bece200045d55b6ff0401d8352",
    "cache_control": "no-cache"
   },
   "newsletter.html": {
-   "bytes": 293738,
-   "sha256": "abda71e7ffeba06bbbe500bb2bb7b9f3b2ce58276f2e31e76422d249549855b3",
+   "bytes": 288059,
+   "sha256": "42c5a3f3637402c7e201a4b7f8d7a04ea2982275cb403673908310452162bb25",
    "cache_control": "no-cache"
   },
   "observatory-uk.html": {
-   "bytes": 923785,
-   "sha256": "e33e7c9efcbfd528ef52aa80a3c3b9c06c918513594d0f80a2a99e7c76afa1be",
+   "bytes": 911334,
+   "sha256": "b602d54e2ea8b688eb7813739c48969a38203fc08f8d3caacf5b3c8636f408c9",
    "cache_control": "no-cache"
   },
   "observatory.html": {
-   "bytes": 660715,
-   "sha256": "36ab6fcd3cfeb82e0c992111d0dd9b80d556355182aad19dff6b9314e5f53d0f",
+   "bytes": 648264,
+   "sha256": "2fef63f5519fdd603d9bc645085d885474a06b08ef2c418f7c378fc92f7ac5af",
    "cache_control": "no-cache"
   },
   "OFL-IBM-Plex-Mono.txt": {
@@ -461,38 +461,38 @@
    "cache_control": "no-cache"
   },
   "partners.html": {
-   "bytes": 94832,
-   "sha256": "a9652c9a116da583e750b2cf1b29a2789de6a8637b2537ee6ff0991bcbbdd5a9",
+   "bytes": 82381,
+   "sha256": "3eba9d25a90e076f0a1f166bcafb18f94fc0322308c27e66254b99230128f1f2",
    "cache_control": "no-cache"
   },
   "privacy-enquiries-de.html": {
-   "bytes": 82590,
-   "sha256": "414c6c57d911ae281bdfb2b66d6eb1271657d1d284697642935ca552b019c835",
+   "bytes": 70139,
+   "sha256": "199b38cfcedbd1c86a9c12b29b4b111c34b61f2f21ec2393997e51cbb52ff6a5",
    "cache_control": "no-cache"
   },
   "privacy-enquiries-el.html": {
-   "bytes": 92024,
-   "sha256": "3453286daec7c8e758a73313a9d4b7dc5034a6013165ced37b39ecf611d62a70",
+   "bytes": 79573,
+   "sha256": "3de5e26e00756ad5824cdc568ad2aa575a1b87081f58968531809a8b565c4e25",
    "cache_control": "no-cache"
   },
   "privacy-enquiries-es.html": {
-   "bytes": 82754,
-   "sha256": "7a7e8409fe80dd915d4b3d11b08f8f94eea4ede59cee9235fec2de37b6bd177f",
+   "bytes": 70303,
+   "sha256": "eddf7e3694fec7eb8e016f3ec1b288dd098d58f3634423bddb88d410c96040c2",
    "cache_control": "no-cache"
   },
   "privacy-enquiries-fr.html": {
-   "bytes": 83270,
-   "sha256": "f6d11c7f0475a8d9b422e5cd63989eb93f1aeaa4ec05ff0d1de1607732863629",
+   "bytes": 70819,
+   "sha256": "b6de797062f8944bee94fe7ae523499e99687df5c544c5b227ce72abaac4ec42",
    "cache_control": "no-cache"
   },
   "privacy-enquiries-uk.html": {
-   "bytes": 89587,
-   "sha256": "9232834e5f0370a1e5659961a41ede58e735577986e1fddbd57a3ad50cd593a5",
+   "bytes": 77136,
+   "sha256": "ca28538ad32c04ff2d0b6a2eeaf0aded85c775487b114ee01c097017094b62e2",
    "cache_control": "no-cache"
   },
   "privacy-enquiries.html": {
-   "bytes": 81186,
-   "sha256": "8c32c14708bf79a2945c1857cad4e6c9d207dc32a970fa4cc5d8b2b9377081c4",
+   "bytes": 68735,
+   "sha256": "2307f8c70797d834bd10ceac175ae8f73aab05fbad51ef588609c33701b69dde",
    "cache_control": "no-cache"
   },
   "public-sans-latin-400-normal.woff2": {
@@ -511,63 +511,63 @@
    "cache_control": "no-cache"
   },
   "readiness-de.html": {
-   "bytes": 105279,
-   "sha256": "79f99e90044d2dd062fdbe13bf503439cf015492684b57d3fc38d94461acdbff",
+   "bytes": 92828,
+   "sha256": "6ff6000281b2f42fc04ebccc9a5a734c6db6c1c2b8ecc1c21d1efc15ffb9804e",
    "cache_control": "no-cache"
   },
   "readiness-el.html": {
-   "bytes": 111902,
-   "sha256": "3c631510d549621efb87b295485441fbdcd34eb9647aed350ead7b9ed68b1e3f",
+   "bytes": 99451,
+   "sha256": "47e4165a5ff9be53c60183cf478513f549bf4338828de09216c18ce914e51889",
    "cache_control": "no-cache"
   },
   "readiness-es.html": {
-   "bytes": 105097,
-   "sha256": "3a5f304d1819b1c99ec85103737d0eefc754f8b0cf8b4444549cf1509fb38d99",
+   "bytes": 92646,
+   "sha256": "97eb583ee8338b2143c711b72a5bcb671111e3f54feb019275499522df78e585",
    "cache_control": "no-cache"
   },
   "readiness-fr.html": {
-   "bytes": 105379,
-   "sha256": "786a1f47fee61c0130341c4aba91cc7978ab232c9776469c4a080e12f113f0f6",
+   "bytes": 92928,
+   "sha256": "140a50f422fe784517453e1f98d597f6f405c20ed58c617bd169acb2021fa2e2",
    "cache_control": "no-cache"
   },
   "readiness-uk.html": {
-   "bytes": 110400,
-   "sha256": "6b7f01c84cddba36135eccd15f1e72c173fe4a3e23fc05791456ec77d18b8679",
+   "bytes": 97949,
+   "sha256": "c8649a0843179428c7ce533e46128fdacb9416c041abd5af4b67b6c525f6a430",
    "cache_control": "no-cache"
   },
   "readiness.html": {
-   "bytes": 103907,
-   "sha256": "e5a3fb6b6646506980f06311366fe49a9ce2ce00eb6a80291416ad13574ec271",
+   "bytes": 91456,
+   "sha256": "0fc70c1c820d63ee8f44968120b0c9d427e156d93c4236bfc29cd9ec50fcb603",
    "cache_control": "no-cache"
   },
   "research-de.html": {
-   "bytes": 213964,
-   "sha256": "1705f4657580d3881834e9e90bca149558b5ced9ab69bcc29801f387037ec6d3",
+   "bytes": 201513,
+   "sha256": "56e11cede258323c165c6763f382080cbe5da6bb997838e77667edf12984961d",
    "cache_control": "no-cache"
   },
   "research-el.html": {
-   "bytes": 219325,
-   "sha256": "f0337a45f2133e350578860515b062f791a5c128703b1efad156343dc0142ff5",
+   "bytes": 206874,
+   "sha256": "ab5e10a490894b4b95a1bd8892968d74e67f82f7d3bc7852a5a5c3e2fce71da6",
    "cache_control": "no-cache"
   },
   "research-es.html": {
-   "bytes": 213890,
-   "sha256": "127767b9ec05d2d461f7cca79c4f73cea9b7aebf3c730abe5e3199168e697877",
+   "bytes": 201439,
+   "sha256": "12e0a486d6445e1cfc185824b8d03701c80e39466f4e143c30bd695276904fa9",
    "cache_control": "no-cache"
   },
   "research-fr.html": {
-   "bytes": 214100,
-   "sha256": "c4ce4dd484df696871ffadcf97471a0763928c39405d704e502170185694a193",
+   "bytes": 201649,
+   "sha256": "549e8c39465d88456f5cc9e95d7bb8523ba318b080a61f8f6c95a40c4184909d",
    "cache_control": "no-cache"
   },
   "research-uk.html": {
-   "bytes": 218410,
-   "sha256": "bdd5a1cf1351b9abb2d791ba7655c48b106a5f7d9c905854f72c299a61b1818a",
+   "bytes": 205959,
+   "sha256": "08d369048043d641d13631f391bac70c780ad8d26c7b80aa8adf426ec18b9acf",
    "cache_control": "no-cache"
   },
   "research.html": {
-   "bytes": 213139,
-   "sha256": "ed0a9dba4a5a1c43f8af37cc1b8e65ce9986fcbfde5cd1cdb6ebe71de49b0d13",
+   "bytes": 200688,
+   "sha256": "056d34cc80b0eb5f7069560e0a952c6621fffb9079a5b46a404cccf61db1fd67",
    "cache_control": "no-cache"
   },
   "robots.txt": {
@@ -576,33 +576,33 @@
    "cache_control": "no-cache"
   },
   "scoping-de.html": {
-   "bytes": 104504,
-   "sha256": "b28419f1760c58649337563019f0d28839a771df7b41cdc52642a95e4c052224",
+   "bytes": 92053,
+   "sha256": "5f375bf63ee11ef9aa65adc5a6d44a345658e45b198efd7af3f31d5b3259656a",
    "cache_control": "no-cache"
   },
   "scoping-el.html": {
-   "bytes": 110890,
-   "sha256": "62e2a63c71b2152c56fb17111b69f71d50145a4229e2b393d39eeb0cbcfd50c1",
+   "bytes": 98439,
+   "sha256": "dfff8d774e96b0c0ee43d6221104f899926b399e78124c36c2bb777a6830ce63",
    "cache_control": "no-cache"
   },
   "scoping-es.html": {
-   "bytes": 104418,
-   "sha256": "f6d30cf80d59eb1315c84c522fb3f8c107b16e1094b626570bffb5389bf1a821",
+   "bytes": 91967,
+   "sha256": "c441e3078aa27ae4b8ea029cc1d9f8e97dc7a5061e0ca4124eb9b6b6930d15f8",
    "cache_control": "no-cache"
   },
   "scoping-fr.html": {
-   "bytes": 104887,
-   "sha256": "e6cb57445d58a7b007007ae2cb81429dc58eda94106d5443fa8a9acd89de412f",
+   "bytes": 92436,
+   "sha256": "cfe1958f22b5c588e5511591eeaae07ac30f950e35a6d546a20e5077f5154dea",
    "cache_control": "no-cache"
   },
   "scoping-uk.html": {
-   "bytes": 109589,
-   "sha256": "b4004a05847387df61c9f7637e9999d0069426e9ed150946cea32bcba61061a9",
+   "bytes": 97138,
+   "sha256": "b0a49857dc0577f8d9f1afc4d4775b6aa6f03eecb1cac0b7a73a757bce137742",
    "cache_control": "no-cache"
   },
   "scoping.html": {
-   "bytes": 103331,
-   "sha256": "3b260f64ab6a78b6ad59fedd0006001fd308ccfa22615e3f62c1c1f0968cac4f",
+   "bytes": 90880,
+   "sha256": "65c9d30fe1d080913a1127dd24599f8368094208523dd3aab818bb13f93b40cd",
    "cache_control": "no-cache"
   },
   "sitemap.txt": {
@@ -641,8 +641,8 @@
    "cache_control": "no-cache"
   },
   "uk.html": {
-   "bytes": 148245,
-   "sha256": "48a42d3778c81c68c6695ece2f93d0472796c67de9d377f67730fbc9c5bb01cf",
+   "bytes": 135790,
+   "sha256": "401c57fd11abe1c9e949d38dfb06b415b7d06e347675de6489207c89bf67f971",
    "cache_control": "no-cache"
   },
   "dsf-film-v73-en.mp4": {
@@ -709,8 +709,8 @@
    "note": "unused since 14 Dec (replaced by v731) NOT ON HOST since the 18 Dec 21:38 UTC overwrite (deleted); not restored"
   },
   "newsletter-2026-12.html": {
-   "bytes": 377577,
-   "sha256": "014a012ffb77844e1899666174764157bff862946b8b5d1a2ba7728542ec7742",
+   "bytes": 370087,
+   "sha256": "6baff37afa874f10867e2ddb12d8e262db5e0f2410ea424c616f55a811712c7f",
    "cache_control": "no-cache"
   },
   "dsf-film-v731-en.mp4": {
@@ -766,94 +766,129 @@
    "cache_control": "no-cache"
   },
   "legal-context-el.html": {
-   "bytes": 169496,
-   "sha256": "f7f3843b7be2feb5fecc67511dc43fe4c98a0120e6412966d75bc961284c9272",
+   "bytes": 157045,
+   "sha256": "ffe25f56372a7f4d2891a14c351d9ce04b73ac5e68e126c344947f2080ec54d2",
    "cache_control": "no-cache"
   },
   "news-es.html": {
-   "bytes": 449967,
-   "sha256": "f9029f9063a99b4c6ba68c8e6bb362f4b1c2a4b02d978f07f068e3c1f2a96794",
+   "bytes": 437516,
+   "sha256": "2d384594bd9395df405e4f4d5424bfcada338597f2ca9d59f20d1e29556fec9f",
    "cache_control": "no-cache"
   },
   "legal-context-uk.html": {
-   "bytes": 168622,
-   "sha256": "aa9a44cf0c25a44c0fd875513a0f9fcb581a85b698e5a1f2cdb2fa182c645e33",
+   "bytes": 156171,
+   "sha256": "f61b6127b968cb13b6613af12a2b90db15e2e8f342d439733bc5d94dbcf41e32",
    "cache_control": "no-cache"
   },
   "enquiry-es.html": {
-   "bytes": 176314,
-   "sha256": "4f62a5a052b10d9ac02bf5bfc463793ff39e9b8964915b48ca44c5ddfc9fc808",
+   "bytes": 163863,
+   "sha256": "2fcbe1b2bfa9b5532eeb2afc73ea6bc2c60e7a8c5599e385e7071202f293deec",
    "cache_control": "no-cache"
   },
   "enquiry-el.html": {
-   "bytes": 181221,
-   "sha256": "a81cf7bf62c76f22c1db6031f44590fce40577fc40186730a6d8d045eff513cf",
+   "bytes": 168770,
+   "sha256": "10cd376f29abe602c28ee236ad3716b2a88488116e90de0bed41919f8135be4d",
    "cache_control": "no-cache"
   },
   "news-fr.html": {
-   "bytes": 450120,
-   "sha256": "ddc8ce5deceb53b34079a77fb152ffab4bd7ec985c53133de25311ccdab5b000",
+   "bytes": 437669,
+   "sha256": "b9168864b6eb87ea9e4683fb8dbaac81d39122ceba50034688b8b85b311d5944",
    "cache_control": "no-cache"
   },
   "enquiry.html": {
-   "bytes": 175282,
-   "sha256": "70bbb3f970103cf045aa6e7b4a79744b19af57f3c064cc01a7f8ab8bed50c148",
+   "bytes": 162831,
+   "sha256": "bb625ca6df70dc8ddfd45bdd2ba59c66dde9d8e3cb6c4e506cdfa62333f74b97",
    "cache_control": "no-cache"
   },
   "news-el.html": {
-   "bytes": 455063,
-   "sha256": "3b71ea9e49ec18a8b5dcdc8abf7216d9edfdec9f6b02e94651d41f11d18ae9c3",
+   "bytes": 442612,
+   "sha256": "bd1bc1dcfce2dc54f0431d068130efe7af94dfad19f0688abe0c21b9bf987bd0",
    "cache_control": "no-cache"
   },
   "news-uk.html": {
-   "bytes": 454301,
-   "sha256": "3b6b48d5921666f63f13d3f8ae3e08d93ed5d05d41bb8c678ebeb995aecf48bc",
+   "bytes": 441850,
+   "sha256": "e64a5f16d27a2da5f60a589d4e8327b5cf1417799b05d73444f8c857d057af49",
    "cache_control": "no-cache"
   },
   "legal-context-de.html": {
-   "bytes": 163983,
-   "sha256": "43ad59af079eda1abc21b94c0490edd9b82ed5663f8a9ba769c785d805c07438",
+   "bytes": 151532,
+   "sha256": "d809dc969cc111dd2dfdd7bf2a920512c0c4f0ae2767a23c86b382b6f2a0fe42",
    "cache_control": "no-cache"
   },
   "enquiry-uk.html": {
-   "bytes": 180927,
-   "sha256": "48a5f63b66f1915f9e23cc4b4605452096ca774b64c6301361a374de1b6a43ed",
+   "bytes": 168476,
+   "sha256": "72d8e0eea4f38c161a2ec44d2cf21f52b18bb4952ded060b45a4a6f2aba1e8ae",
    "cache_control": "no-cache"
   },
   "legal-context-es.html": {
-   "bytes": 164148,
-   "sha256": "a06df7e6ba82445a4080b9dccf2e47773f931620a93eacdc83b3b2876b091986",
+   "bytes": 151697,
+   "sha256": "e0adef6b713a5792a93f80f502205dbc5239377b9dac54f72699471ee05a4550",
    "cache_control": "no-cache"
   },
   "enquiry-fr.html": {
-   "bytes": 176452,
-   "sha256": "591c4a1fa6ad8e82f34b1d14e59c428cf6300168752b40ea889e4b0984e94f57",
+   "bytes": 164001,
+   "sha256": "686984ac9c557c6c7c8b957e57eb6e592d70b00cd0a221bf11ef5dc9a689388f",
    "cache_control": "no-cache"
   },
   "legal-context-fr.html": {
-   "bytes": 164203,
-   "sha256": "6f64b7362ce07b014b40c32798116b60610fe67b028feddae209443989b0c4a5",
+   "bytes": 151752,
+   "sha256": "34ff7523f3b5c780affe6f0313fce8c1556aa8fceff4bc2aad7e053c9f4c20c0",
    "cache_control": "no-cache"
   },
   "news.html": {
-   "bytes": 449651,
-   "sha256": "295caa2c35b191f09fe24feeaa9ac9ad06c91ba5231f8d4f16bbd0362d2f2d89",
+   "bytes": 437200,
+   "sha256": "bb87e723f36c894f7915d5945af49eac31439beac945ab3cb5d2a3e0c4013e9e",
    "cache_control": "no-cache"
   },
   "legal-context.html": {
-   "bytes": 163478,
-   "sha256": "863a1e317602fb43e1bcbe7d125db359f2d0a24df454d1aa969e6050edc2635a",
+   "bytes": 151027,
+   "sha256": "04a3eb0274d7d2721ef0fd04a6dcc229c1cdbb6b68fb5046ab37f09c7d004f0c",
    "cache_control": "no-cache"
   },
   "news-de.html": {
-   "bytes": 449952,
-   "sha256": "0200a09a973889fbd5f9a3f14b7be80a59c56610ad1327fdc7fdefc9f132f9d1",
+   "bytes": 437501,
+   "sha256": "b2ed1ef4fa12ac6ba38c76375dd19ac98557c67a615dd2ba0b599c5fc83ea19a",
    "cache_control": "no-cache"
   },
   "enquiry-de.html": {
-   "bytes": 176385,
-   "sha256": "f459142713a4b5f88ce22ec879361a3eecce6d459d7c78f72c27601de53d55df",
+   "bytes": 163934,
+   "sha256": "a6e278c598108bed5d961e6015440dcbd7b6d475f93b217b842bc858b7d2bb5e",
    "cache_control": "no-cache"
+  },
+  "dsf-share-portico.webp": {
+   "bytes": 24364,
+   "sha256": "ecf041e74b5406e0a9390acc83d136b5b8feafa422936c49bacc96d0a71a80c5",
+   "cache_control": "no-cache"
+  },
+  "dsf-film-v737-en.mp4": {
+   "bytes": 9321792,
+   "sha256": "761ccd9db5e80d31893fab0427729d0a0094dd823951c16acb4e434b427b5926",
+   "cache_control": null
+  },
+  "dsf-film-v737-en.vtt": {
+   "bytes": 3119,
+   "sha256": "4e31cac4aafbe78a015dbf75413925dd2c5df31d243eec74c9101e4053e16119",
+   "cache_control": null
+  },
+  "dsf-film-v737-uk.mp4": {
+   "bytes": 9397783,
+   "sha256": "21b9894e0c7e0390ce14bcd710faeaefc9a0b44e24cec2f647f382afc43a89b7",
+   "cache_control": null
+  },
+  "dsf-film-v737-uk.vtt": {
+   "bytes": 4562,
+   "sha256": "1942b8cf1b2e7637f288c441b2141ab93e6fd91313cbfbd8187da3fbf271b7da",
+   "cache_control": null
+  },
+  "dsf-hero-loop-v74.mp4": {
+   "bytes": 1366894,
+   "sha256": "95f045f1b0aec10fdf614241ec4d79dec952e5682c739750093a704eef8390db",
+   "cache_control": null
+  },
+  "dsf-hero-loop-v74.webm": {
+   "bytes": 1343625,
+   "sha256": "c94e3a7320da60c9931103c6ebb5984671d77227b7e1f30185e13d19568fa2b1",
+   "cache_control": null
   }
  }
 }
