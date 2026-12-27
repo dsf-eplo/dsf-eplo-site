@@ -1,7 +1,7 @@
 {
  "about": "Fingerprints of every file on the dsf-eplo.org host. The live files are the base of the site since 26 November 2026 (claude/Site_Live_Base_2026-11-26.md). Before patching a file, fetch it from the host with cache reload and compare its SHA-256 with this list: a mismatch means someone changed it outside the method. After each upload, update the entry.",
  "taken": "2026-11-26T07:52:21.425Z",
- "updated": "2026-12-21 (~07:00 Bangkok): FULL REBUILD after the 18 Dec 21:38 UTC bulk overwrite (old generator output synced with delete). 145 files uploaded through the panel from Chrome (no-cache on uploads), all 145 verified byte for byte. Base: Downloads/dsf-eplo-site_2026-12-07.zip + 13-18 Dec changes (site-incident-2026-12-18/rebuild.py, news3.py, council_pres.py). Council pages now carry the Leadership (Director + President Mensi) cards. Fonts/OFL/test.txt were identical and were not re-uploaded. Entries for all 145 files re-hashed. PREVIOUS: 2026-12-18 (~10:45 Bangkok): film files dsf-film-v736-* (clean encode, no C2PA box) uploaded by Claude via the panel; home pages point to them. 2026-12-17 (~11:45 Bangkok): film v7.3.5 (dsf-film-v735-*; files carry a C2PA uuid box added on download, media data identical). 2026-12-17 (~10:25 Bangkok): film <video> now uses src attribute + preload=metadata (Safari fix attempt). 2026-12-17 (~10:10 Bangkok): film v7.3.4 (dsf-film-v734-uk/en.mp4, uploaded by the Director); home pages point to it (they had pointed to v732, never on the host; v731 mp4 now 403 on host). 2026-12-14 (~12:30 Bangkok): home-page restructure, 69 pages re-uploaded (no-cache, verified byte for byte at upload): new news, legal-context, enquiry pages (x6 languages); Standard section moved into method pages; home pages keep hero, problem, film, services, start, engagement only, footer address cut; nav updated on all pages; about pages got Director/President layout CSS. Entries for these 69 files are NOT re-hashed here: re-hash from live before relying on them. 2026-12-14 (~10:55 Bangkok): hero loop enabled on phones too (Director). 2026-12-14 (~10:50 Bangkok): six about pages: 'EPLO Office in Ukraine' card (#eplo-ua, with Voloshyn photo and milestone timeline) removed; link to it in the 'Operations in Ukraine' card unlinked. 2026-12-14 (~10:45 Bangkok): film v7.3.1 (no fiction label burned in or as first subtitle cue; AAC 48 kHz stereo) and 6 VTT uploaded by the Director; home pages point to v731, hero loop lists MP4 before WebM. 2026-12-14 (~09:50 Bangkok): newsletter-2026-12.html (No. 3) added and newsletter.html lists it; 26 pages renamed Project Office -> Administrative Office in six languages (about, consultation, council, privacy-enquiries x6; observatory EN/UK); all uploaded with no-cache and checked byte for byte. NOTE: most other entries predate 6 Dec re-uploads and no longer match the host; re-hash before relying on them. 2026-12-13 (~22:55 Bangkok): film v7.3 media (UK/EN films, hero loop webm/mp4, poster, 6 VTT) uploaded by the Director; six home pages patched (hero video loop on desktop, new film with 6 subtitle tracks, transcript, disclosure, CTA) and uploaded with no-cache. Other home-page changes made after 6 Dec outside the method (per-language v6 film) were the base. 2026-12-06 (last upload ~11:40 Bangkok): all 72 pages re-uploaded after the home-page restructure, the site-wide rename Observatory -> Case studies and the header colour of 'An Institute by'; verified byte for byte | 21 Dec 2026 later: banners 2-4 re-made from Unsplash; Voloshyn card removed from About leadership; President Mensi first then Director Paziuk on about and council (all 6 languages); hashes re-taken from live. | 21 Dec 2026: Co-Chairs section removed from council pages (6 languages), re-hashed. | 25 Dec 2026, about 15:54 Bangkok: Portico logo upload, 93 pages and dsf-share-portico.webp re-hashed and verified live; home pages now recorded with film v737 and hero loop v74. | 25 Dec 2026: removed 5 retired files no longer on the host (v731 en/uk vtt, hero loop v73, test.txt); copies in the Drive folder \"Retired website files 2026-12-25\".",
+ "updated": "2026-12-21 (~07:00 Bangkok): FULL REBUILD after the 18 Dec 21:38 UTC bulk overwrite (old generator output synced with delete). 145 files uploaded through the panel from Chrome (no-cache on uploads), all 145 verified byte for byte. Base: Downloads/dsf-eplo-site_2026-12-07.zip + 13-18 Dec changes (site-incident-2026-12-18/rebuild.py, news3.py, council_pres.py). Council pages now carry the Leadership (Director + President Mensi) cards. Fonts/OFL/test.txt were identical and were not re-uploaded. Entries for all 145 files re-hashed. PREVIOUS: 2026-12-18 (~10:45 Bangkok): film files dsf-film-v736-* (clean encode, no C2PA box) uploaded by Claude via the panel; home pages point to them. 2026-12-17 (~11:45 Bangkok): film v7.3.5 (dsf-film-v735-*; files carry a C2PA uuid box added on download, media data identical). 2026-12-17 (~10:25 Bangkok): film <video> now uses src attribute + preload=metadata (Safari fix attempt). 2026-12-17 (~10:10 Bangkok): film v7.3.4 (dsf-film-v734-uk/en.mp4, uploaded by the Director); home pages point to it (they had pointed to v732, never on the host; v731 mp4 now 403 on host). 2026-12-14 (~12:30 Bangkok): home-page restructure, 69 pages re-uploaded (no-cache, verified byte for byte at upload): new news, legal-context, enquiry pages (x6 languages); Standard section moved into method pages; home pages keep hero, problem, film, services, start, engagement only, footer address cut; nav updated on all pages; about pages got Director/President layout CSS. Entries for these 69 files are NOT re-hashed here: re-hash from live before relying on them. 2026-12-14 (~10:55 Bangkok): hero loop enabled on phones too (Director). 2026-12-14 (~10:50 Bangkok): six about pages: 'EPLO Office in Ukraine' card (#eplo-ua, with Voloshyn photo and milestone timeline) removed; link to it in the 'Operations in Ukraine' card unlinked. 2026-12-14 (~10:45 Bangkok): film v7.3.1 (no fiction label burned in or as first subtitle cue; AAC 48 kHz stereo) and 6 VTT uploaded by the Director; home pages point to v731, hero loop lists MP4 before WebM. 2026-12-14 (~09:50 Bangkok): newsletter-2026-12.html (No. 3) added and newsletter.html lists it; 26 pages renamed Project Office -> Administrative Office in six languages (about, consultation, council, privacy-enquiries x6; observatory EN/UK); all uploaded with no-cache and checked byte for byte. NOTE: most other entries predate 6 Dec re-uploads and no longer match the host; re-hash before relying on them. 2026-12-13 (~22:55 Bangkok): film v7.3 media (UK/EN films, hero loop webm/mp4, poster, 6 VTT) uploaded by the Director; six home pages patched (hero video loop on desktop, new film with 6 subtitle tracks, transcript, disclosure, CTA) and uploaded with no-cache. Other home-page changes made after 6 Dec outside the method (per-language v6 film) were the base. 2026-12-06 (last upload ~11:40 Bangkok): all 72 pages re-uploaded after the home-page restructure, the site-wide rename Observatory -> Case studies and the header colour of 'An Institute by'; verified byte for byte | 21 Dec 2026 later: banners 2-4 re-made from Unsplash; Voloshyn card removed from About leadership; President Mensi first then Director Paziuk on about and council (all 6 languages); hashes re-taken from live. | 21 Dec 2026: Co-Chairs section removed from council pages (6 languages), re-hashed. | 25 Dec 2026, about 15:54 Bangkok: Portico logo upload, 93 pages and dsf-share-portico.webp re-hashed and verified live; home pages now recorded with film v737 and hero loop v74. | 25 Dec 2026: removed 5 retired files no longer on the host (v731 en/uk vtt, hero loop v73, test.txt); copies in the Drive folder \"Retired website files 2026-12-25\". | 27 Dec 2026: Robodebt film (E01) published 26 Dec 2026, about 11:34 Bangkok, from the DSF Media Lab project: 8 new files added, news.html and news-uk.html re-hashed (one new item each is the only difference). The 4 HTML pages were uploaded without Cache-Control; re-uploaded unchanged with no-cache on 27 Dec 2026 (approved by the Director), verified.",
  "source": "https://dsf-eplo.org/",
  "files": {
   "about-de.html": {
@@ -781,8 +781,8 @@
    "cache_control": "no-cache"
   },
   "news-uk.html": {
-   "bytes": 441850,
-   "sha256": "e64a5f16d27a2da5f60a589d4e8327b5cf1417799b05d73444f8c857d057af49",
+   "bytes": 442748,
+   "sha256": "38b3b10440fdcc6088b63af5cbc0e62ad323470e9ea2aa713eb9c402af217b2a",
    "cache_control": "no-cache"
   },
   "legal-context-de.html": {
@@ -811,8 +811,8 @@
    "cache_control": "no-cache"
   },
   "news.html": {
-   "bytes": 437200,
-   "sha256": "bb87e723f36c894f7915d5945af49eac31439beac945ab3cb5d2a3e0c4013e9e",
+   "bytes": 437783,
+   "sha256": "db40595705e60e983e5cf7515f5826c81ff65921bd65d6f656f2f24ee7dd6b03",
    "cache_control": "no-cache"
   },
   "legal-context.html": {
@@ -863,6 +863,46 @@
   "dsf-hero-loop-v74.webm": {
    "bytes": 1343625,
    "sha256": "c94e3a7320da60c9931103c6ebb5984671d77227b7e1f30185e13d19568fa2b1",
+   "cache_control": null
+  },
+  "film-robodebt.html": {
+   "bytes": 152279,
+   "sha256": "dbbf143b29546e4b88dd023f915a59b5cd0509e81e3e79346e8344b3727e9dce",
+   "cache_control": "no-cache"
+  },
+  "film-robodebt-uk.html": {
+   "bytes": 157335,
+   "sha256": "131459deeab8750c51932c34e19e13bb7727db5b149be125b7f2f6e31c5dc3aa",
+   "cache_control": "no-cache"
+  },
+  "dsf-e01-robodebt-en.mp4": {
+   "bytes": 6551976,
+   "sha256": "440e1727cd086796e461353ecd688b18347ca94483a47b1871bdd7cbd4305b25",
+   "cache_control": null
+  },
+  "dsf-e01-robodebt-uk.mp4": {
+   "bytes": 6642644,
+   "sha256": "28bfb51f372e83431132925f3e50d1dbfdb401739caa7525a538f4e166da0a42",
+   "cache_control": null
+  },
+  "dsf-e01-robodebt-en.vtt": {
+   "bytes": 1639,
+   "sha256": "cff5ff082b02939358657fd841aa6f1c7bda68b9d197052d9d90bf655cdb1351",
+   "cache_control": null
+  },
+  "dsf-e01-robodebt-uk.vtt": {
+   "bytes": 2491,
+   "sha256": "aa9cb44dfb37cc914a7800ddf58186e615d1c78d858a9956cc91cb766561f44d",
+   "cache_control": null
+  },
+  "dsf-e01-robodebt-poster-en.webp": {
+   "bytes": 53768,
+   "sha256": "17aa709289431ae638691b6d867eb6113bd762eb55cd5358f64d1ce98ae33b09",
+   "cache_control": null
+  },
+  "dsf-e01-robodebt-poster-uk.webp": {
+   "bytes": 54306,
+   "sha256": "be5d506ee91db2e4a8c33ab56d77989f9db12decc1db3d389ecd416ab7b17ecb",
    "cache_control": null
   }
  }
