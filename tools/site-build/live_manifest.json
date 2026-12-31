@@ -1,7 +1,7 @@
 {
  "about": "Fingerprints of every file on the dsf-eplo.org host. The live files are the base of the site since 26 November 2026 (claude/Site_Live_Base_2026-11-26.md). Before patching a file, fetch it from the host with cache reload and compare its SHA-256 with this list: a mismatch means someone changed it outside the method. After each upload, update the entry.",
  "taken": "2026-11-26T07:52:21.425Z",
- "updated": "2026-12-21 (~07:00 Bangkok): FULL REBUILD after the 18 Dec 21:38 UTC bulk overwrite (old generator output synced with delete). 145 files uploaded through the panel from Chrome (no-cache on uploads), all 145 verified byte for byte. Base: Downloads/dsf-eplo-site_2026-12-07.zip + 13-18 Dec changes (site-incident-2026-12-18/rebuild.py, news3.py, council_pres.py). Council pages now carry the Leadership (Director + President Mensi) cards. Fonts/OFL/test.txt were identical and were not re-uploaded. Entries for all 145 files re-hashed. PREVIOUS: 2026-12-18 (~10:45 Bangkok): film files dsf-film-v736-* (clean encode, no C2PA box) uploaded by Claude via the panel; home pages point to them. 2026-12-17 (~11:45 Bangkok): film v7.3.5 (dsf-film-v735-*; files carry a C2PA uuid box added on download, media data identical). 2026-12-17 (~10:25 Bangkok): film <video> now uses src attribute + preload=metadata (Safari fix attempt). 2026-12-17 (~10:10 Bangkok): film v7.3.4 (dsf-film-v734-uk/en.mp4, uploaded by the Director); home pages point to it (they had pointed to v732, never on the host; v731 mp4 now 403 on host). 2026-12-14 (~12:30 Bangkok): home-page restructure, 69 pages re-uploaded (no-cache, verified byte for byte at upload): new news, legal-context, enquiry pages (x6 languages); Standard section moved into method pages; home pages keep hero, problem, film, services, start, engagement only, footer address cut; nav updated on all pages; about pages got Director/President layout CSS. Entries for these 69 files are NOT re-hashed here: re-hash from live before relying on them. 2026-12-14 (~10:55 Bangkok): hero loop enabled on phones too (Director). 2026-12-14 (~10:50 Bangkok): six about pages: 'EPLO Office in Ukraine' card (#eplo-ua, with Voloshyn photo and milestone timeline) removed; link to it in the 'Operations in Ukraine' card unlinked. 2026-12-14 (~10:45 Bangkok): film v7.3.1 (no fiction label burned in or as first subtitle cue; AAC 48 kHz stereo) and 6 VTT uploaded by the Director; home pages point to v731, hero loop lists MP4 before WebM. 2026-12-14 (~09:50 Bangkok): newsletter-2026-12.html (No. 3) added and newsletter.html lists it; 26 pages renamed Project Office -> Administrative Office in six languages (about, consultation, council, privacy-enquiries x6; observatory EN/UK); all uploaded with no-cache and checked byte for byte. NOTE: most other entries predate 6 Dec re-uploads and no longer match the host; re-hash before relying on them. 2026-12-13 (~22:55 Bangkok): film v7.3 media (UK/EN films, hero loop webm/mp4, poster, 6 VTT) uploaded by the Director; six home pages patched (hero video loop on desktop, new film with 6 subtitle tracks, transcript, disclosure, CTA) and uploaded with no-cache. Other home-page changes made after 6 Dec outside the method (per-language v6 film) were the base. 2026-12-06 (last upload ~11:40 Bangkok): all 72 pages re-uploaded after the home-page restructure, the site-wide rename Observatory -> Case studies and the header colour of 'An Institute by'; verified byte for byte | 21 Dec 2026 later: banners 2-4 re-made from Unsplash; Voloshyn card removed from About leadership; President Mensi first then Director Paziuk on about and council (all 6 languages); hashes re-taken from live. | 21 Dec 2026: Co-Chairs section removed from council pages (6 languages), re-hashed. | 25 Dec 2026, about 15:54 Bangkok: Portico logo upload, 93 pages and dsf-share-portico.webp re-hashed and verified live; home pages now recorded with film v737 and hero loop v74. | 25 Dec 2026: removed 5 retired files no longer on the host (v731 en/uk vtt, hero loop v73, test.txt); copies in the Drive folder \"Retired website files 2026-12-25\". | 27 Dec 2026: Robodebt film (E01) published 26 Dec 2026, about 11:34 Bangkok, from the DSF Media Lab project: 8 new files added, news.html and news-uk.html re-hashed (one new item each is the only difference). The 4 HTML pages were uploaded without Cache-Control; re-uploaded unchanged with no-cache on 27 Dec 2026 (approved by the Director), verified.",
+ "updated": "2026-12-31: 33 files re-hashed after the Library for judges links (6 languages), About menu fix and sitemap update; all served with no-cache. 2026-12-21 (~07:00 Bangkok): FULL REBUILD after the 18 Dec 21:38 UTC bulk overwrite (old generator output synced with delete). 145 files uploaded through the panel from Chrome (no-cache on uploads), all 145 verified byte for byte. Base: Downloads/dsf-eplo-site_2026-12-07.zip + 13-18 Dec changes (site-incident-2026-12-18/rebuild.py, news3.py, council_pres.py). Council pages now carry the Leadership (Director + President Mensi) cards. Fonts/OFL/test.txt were identical and were not re-uploaded. Entries for all 145 files re-hashed. PREVIOUS: 2026-12-18 (~10:45 Bangkok): film files dsf-film-v736-* (clean encode, no C2PA box) uploaded by Claude via the panel; home pages point to them. 2026-12-17 (~11:45 Bangkok): film v7.3.5 (dsf-film-v735-*; files carry a C2PA uuid box added on download, media data identical). 2026-12-17 (~10:25 Bangkok): film <video> now uses src attribute + preload=metadata (Safari fix attempt). 2026-12-17 (~10:10 Bangkok): film v7.3.4 (dsf-film-v734-uk/en.mp4, uploaded by the Director); home pages point to it (they had pointed to v732, never on the host; v731 mp4 now 403 on host). 2026-12-14 (~12:30 Bangkok): home-page restructure, 69 pages re-uploaded (no-cache, verified byte for byte at upload): new news, legal-context, enquiry pages (x6 languages); Standard section moved into method pages; home pages keep hero, problem, film, services, start, engagement only, footer address cut; nav updated on all pages; about pages got Director/President layout CSS. Entries for these 69 files are NOT re-hashed here: re-hash from live before relying on them. 2026-12-14 (~10:55 Bangkok): hero loop enabled on phones too (Director). 2026-12-14 (~10:50 Bangkok): six about pages: 'EPLO Office in Ukraine' card (#eplo-ua, with Voloshyn photo and milestone timeline) removed; link to it in the 'Operations in Ukraine' card unlinked. 2026-12-14 (~10:45 Bangkok): film v7.3.1 (no fiction label burned in or as first subtitle cue; AAC 48 kHz stereo) and 6 VTT uploaded by the Director; home pages point to v731, hero loop lists MP4 before WebM. 2026-12-14 (~09:50 Bangkok): newsletter-2026-12.html (No. 3) added and newsletter.html lists it; 26 pages renamed Project Office -> Administrative Office in six languages (about, consultation, council, privacy-enquiries x6; observatory EN/UK); all uploaded with no-cache and checked byte for byte. NOTE: most other entries predate 6 Dec re-uploads and no longer match the host; re-hash before relying on them. 2026-12-13 (~22:55 Bangkok): film v7.3 media (UK/EN films, hero loop webm/mp4, poster, 6 VTT) uploaded by the Director; six home pages patched (hero video loop on desktop, new film with 6 subtitle tracks, transcript, disclosure, CTA) and uploaded with no-cache. Other home-page changes made after 6 Dec outside the method (per-language v6 film) were the base. 2026-12-06 (last upload ~11:40 Bangkok): all 72 pages re-uploaded after the home-page restructure, the site-wide rename Observatory -> Case studies and the header colour of 'An Institute by'; verified byte for byte | 21 Dec 2026 later: banners 2-4 re-made from Unsplash; Voloshyn card removed from About leadership; President Mensi first then Director Paziuk on about and council (all 6 languages); hashes re-taken from live. | 21 Dec 2026: Co-Chairs section removed from council pages (6 languages), re-hashed. | 25 Dec 2026, about 15:54 Bangkok: Portico logo upload, 93 pages and dsf-share-portico.webp re-hashed and verified live; home pages now recorded with film v737 and hero loop v74. | 25 Dec 2026: removed 5 retired files no longer on the host (v731 en/uk vtt, hero loop v73, test.txt); copies in the Drive folder \"Retired website files 2026-12-25\". | 27 Dec 2026: Robodebt film (E01) published 26 Dec 2026, about 11:34 Bangkok, from the DSF Media Lab project: 8 new files added, news.html and news-uk.html re-hashed (one new item each is the only difference). The 4 HTML pages were uploaded without Cache-Control; re-uploaded unchanged with no-cache on 27 Dec 2026 (approved by the Director), verified.",
  "source": "https://dsf-eplo.org/",
  "files": {
   "about-de.html": {
@@ -110,38 +110,38 @@
    "cache_control": "no-cache"
   },
   "courses-de.html": {
-   "bytes": 90344,
-   "sha256": "0683d46ae552d1fdb1f6115cd7fb1b81dfb1dfa3d13fe048291d78a57d58a5cc",
+   "bytes": 90503,
+   "sha256": "d7494d23c36d36f35565278f0f456f823cd1e8630f4f08fb6725d506df191c9b",
    "cache_control": "no-cache"
   },
   "courses-el.html": {
-   "bytes": 95623,
-   "sha256": "7ad7eeee3ac23739836af3e334776c68136c33d340f8b47d4ea19b9be94731f5",
+   "bytes": 95793,
+   "sha256": "6f404717a43169e5c44cf4e531d4dd4e4c23dd79b2656ea243954a2aa068e689",
    "cache_control": "no-cache"
   },
   "courses-es.html": {
-   "bytes": 90559,
-   "sha256": "cfdb3917ea38e367557de6ba6283a6d565915cf2d2101bc6f0633db2936081a7",
+   "bytes": 90707,
+   "sha256": "dc2d21f8e6646d0542feb32821e111c99ec11d7e2670283c9ba5fbfd4e07eaa5",
    "cache_control": "no-cache"
   },
   "courses-fr.html": {
-   "bytes": 90561,
-   "sha256": "1afb1bc1c4a6e497a3fbd238e48cf47f4a1217a43327357a734c2f8db435b121",
+   "bytes": 90715,
+   "sha256": "b158d05810d82bc965c0d7b2c6f41f0adebac859ad3b7f1017add96eff5291f3",
    "cache_control": "no-cache"
   },
   "courses-uk.html": {
-   "bytes": 94472,
-   "sha256": "93de65d2f18ab8258358cc13c6d3f43d9c650adf6727b7c3d1e48cd3c424d59c",
+   "bytes": 94570,
+   "sha256": "f94416d434d857add3a239fdbc94dd0e93b15abc53a394d251b36983a6596e9b",
    "cache_control": "no-cache"
   },
   "courses.html": {
-   "bytes": 89389,
-   "sha256": "d03c4cd9ae160acb02d6dacab6adfa03f9411db02ffe7496d6c77807af3ff5a7",
+   "bytes": 89462,
+   "sha256": "dd9bfa5b6e7df0ea8f28f203b459099cfb067aeed5dee618c4270b0a9e8546f3",
    "cache_control": "no-cache"
   },
   "de.html": {
-   "bytes": 125946,
-   "sha256": "9a17967b815e882deb18a6f6d19272b1bdece4a0706f040c2892681a1fb5c40a",
+   "bytes": 126128,
+   "sha256": "ebd5ad0b4db8bea2d340c4b2e9a805d825a11725cbfa95d60a41c7b3f5347b8b",
    "cache_control": "no-cache"
   },
   "DPL_Standard_Consultation_Draft_v1.0_DE.pdf": {
@@ -261,18 +261,18 @@
    "note": "NOT ON HOST since the 18 Dec 21:38 UTC overwrite (deleted); not restored"
   },
   "el.html": {
-   "bytes": 138899,
-   "sha256": "782b86295dd8d6aa146af6d3856f8dc413197e5f2ddd6ea01a3988fc013ae9b5",
+   "bytes": 139115,
+   "sha256": "04babb35dcaea59accfaa7457b46a0ce27b455f38efd206f056241974e4607a7",
    "cache_control": "no-cache"
   },
   "es.html": {
-   "bytes": 125918,
-   "sha256": "e67c442f69a832a777e33e91ccb8215bdc3d55d3c1d5ffad17be79d123b1ebf9",
+   "bytes": 126085,
+   "sha256": "3fc9e3b31d4fa88fb1d0911d37ab84db94a4dd992c36fbf687463f7d1eec5cdd",
    "cache_control": "no-cache"
   },
   "fr.html": {
-   "bytes": 126755,
-   "sha256": "23acd8d9a7b49aeff916e72b5c0882e2847431beaae2d909e0e74f01461eb415",
+   "bytes": 126930,
+   "sha256": "9d688b2c8242c5e770ebed03a7f1e8438b99fc7272ff91e56aa79cc55c5ac40d",
    "cache_control": "no-cache"
   },
   "full-assessment-de.html": {
@@ -376,8 +376,8 @@
    "cache_control": "no-cache"
   },
   "index.html": {
-   "bytes": 122675,
-   "sha256": "011a8fbdfae481c9058c95053a73b517048311aac4e6ff22b75b47beb255ba4f",
+   "bytes": 122768,
+   "sha256": "798c6ebc28792477d4a63774cf76c7844706ceb8c5f636797b3c6f5d5519c85a",
    "cache_control": "no-cache"
   },
   "method-de.html": {
@@ -426,13 +426,13 @@
    "cache_control": "no-cache"
   },
   "observatory-uk.html": {
-   "bytes": 911334,
-   "sha256": "b602d54e2ea8b688eb7813739c48969a38203fc08f8d3caacf5b3c8636f408c9",
+   "bytes": 911544,
+   "sha256": "705b369a3518ea6c348c936e0dd8bb1373baf579e271e6af6de60655d52473bd",
    "cache_control": "no-cache"
   },
   "observatory.html": {
-   "bytes": 648264,
-   "sha256": "2fef63f5519fdd603d9bc645085d885474a06b08ef2c418f7c378fc92f7ac5af",
+   "bytes": 648400,
+   "sha256": "40691c67d1391e45cdd093ac9ab72f094f696b77b2da0c591451c65e88c65c88",
    "cache_control": "no-cache"
   },
   "OFL-IBM-Plex-Mono.txt": {
@@ -511,63 +511,63 @@
    "cache_control": "no-cache"
   },
   "readiness-de.html": {
-   "bytes": 92828,
-   "sha256": "6ff6000281b2f42fc04ebccc9a5a734c6db6c1c2b8ecc1c21d1efc15ffb9804e",
+   "bytes": 93144,
+   "sha256": "6b3652469e005518996e2dd1b817026e56334a033b36750ace4e4102d57d10b9",
    "cache_control": "no-cache"
   },
   "readiness-el.html": {
-   "bytes": 99451,
-   "sha256": "47e4165a5ff9be53c60183cf478513f549bf4338828de09216c18ce914e51889",
+   "bytes": 99948,
+   "sha256": "3fa75acc7df97b7e611fe537cb20e6e6288bd9ca632fe1cf5320ffe36bb1deb2",
    "cache_control": "no-cache"
   },
   "readiness-es.html": {
-   "bytes": 92646,
-   "sha256": "97eb583ee8338b2143c711b72a5bcb671111e3f54feb019275499522df78e585",
+   "bytes": 92934,
+   "sha256": "2a9faf7e092e9c472153bd00aadadee748ef63ced1bbb0b58a46cad4b04f9136",
    "cache_control": "no-cache"
   },
   "readiness-fr.html": {
-   "bytes": 92928,
-   "sha256": "140a50f422fe784517453e1f98d597f6f405c20ed58c617bd169acb2021fa2e2",
+   "bytes": 93232,
+   "sha256": "d020619815ac1ef12cee7f9e291677dda9f1dd2c55751bb703ce3b7788b91c1a",
    "cache_control": "no-cache"
   },
   "readiness-uk.html": {
-   "bytes": 97949,
-   "sha256": "c8649a0843179428c7ce533e46128fdacb9416c041abd5af4b67b6c525f6a430",
+   "bytes": 98317,
+   "sha256": "d09a4b41da4d533b56be8bb7b560c63110e99d81917db1e7f39a88a6218e58ff",
    "cache_control": "no-cache"
   },
   "readiness.html": {
-   "bytes": 91456,
-   "sha256": "0fc70c1c820d63ee8f44968120b0c9d427e156d93c4236bfc29cd9ec50fcb603",
+   "bytes": 91637,
+   "sha256": "1407a851323827ff8c28776b80bc76f2630704a885cf93f83c10bba1ecb347eb",
    "cache_control": "no-cache"
   },
   "research-de.html": {
-   "bytes": 201513,
-   "sha256": "56e11cede258323c165c6763f382080cbe5da6bb997838e77667edf12984961d",
+   "bytes": 201857,
+   "sha256": "1d1a35c191b637a5063895d526690915ba722855b8d796713a813808374e75d8",
    "cache_control": "no-cache"
   },
   "research-el.html": {
-   "bytes": 206874,
-   "sha256": "ab5e10a490894b4b95a1bd8892968d74e67f82f7d3bc7852a5a5c3e2fce71da6",
+   "bytes": 207360,
+   "sha256": "4ebf4c2bf726d005614307404b57b67303ecfffb7c453b4f9a3eadaebc07132b",
    "cache_control": "no-cache"
   },
   "research-es.html": {
-   "bytes": 201439,
-   "sha256": "12e0a486d6445e1cfc185824b8d03701c80e39466f4e143c30bd695276904fa9",
+   "bytes": 201763,
+   "sha256": "274f2b1b7d1cc7159c85845a1477ab7f111795dc37104b24e1a62bf78a40e2a9",
    "cache_control": "no-cache"
   },
   "research-fr.html": {
-   "bytes": 201649,
-   "sha256": "549e8c39465d88456f5cc9e95d7bb8523ba318b080a61f8f6c95a40c4184909d",
+   "bytes": 201997,
+   "sha256": "06423d1c4de6caadf4728a8aee9ccd9cbc303ec29aec9ea017eb9a944f6a6540",
    "cache_control": "no-cache"
   },
   "research-uk.html": {
-   "bytes": 205959,
-   "sha256": "08d369048043d641d13631f391bac70c780ad8d26c7b80aa8adf426ec18b9acf",
+   "bytes": 206326,
+   "sha256": "1de6d8302bf30b977038c9edff92f100259d071fcc41fb39a2a157a43cbcec14",
    "cache_control": "no-cache"
   },
   "research.html": {
-   "bytes": 200688,
-   "sha256": "056d34cc80b0eb5f7069560e0a952c6621fffb9079a5b46a404cccf61db1fd67",
+   "bytes": 200923,
+   "sha256": "0748698a701f8c6c575e2695a1be6dd3c2e994859b58a2dd830446db770d0db7",
    "cache_control": "no-cache"
   },
   "robots.txt": {
@@ -606,8 +606,8 @@
    "cache_control": "no-cache"
   },
   "sitemap.txt": {
-   "bytes": 2782,
-   "sha256": "e5d2328fb918fc71375b145ddf9eca7acb7b9936053a19ab4e8f3a1b89379a39",
+   "bytes": 2867,
+   "sha256": "13eba5b50908b0a0fa0033757fc2bd0f319f9fb4171cf5093d009aa704e1770d",
    "cache_control": "no-cache"
   },
   "source-code-pro-greek-400-normal.woff2": {
@@ -636,8 +636,8 @@
    "cache_control": "no-cache"
   },
   "uk.html": {
-   "bytes": 135790,
-   "sha256": "401c57fd11abe1c9e949d38dfb06b415b7d06e347675de6489207c89bf67f971",
+   "bytes": 135943,
+   "sha256": "d541df07ebdd5173d84c10e443bb8459623b7f871c0eb349a8f9fc040520d43c",
    "cache_control": "no-cache"
   },
   "dsf-film-v73-en.mp4": {
@@ -741,8 +741,8 @@
    "cache_control": "no-cache"
   },
   "legal-context-el.html": {
-   "bytes": 157045,
-   "sha256": "ffe25f56372a7f4d2891a14c351d9ce04b73ac5e68e126c344947f2080ec54d2",
+   "bytes": 157416,
+   "sha256": "a931036e1189b5a68513540712d397b61c75bd7d8be6da213e970567473d1afc",
    "cache_control": "no-cache"
   },
   "news-es.html": {
@@ -751,8 +751,8 @@
    "cache_control": "no-cache"
   },
   "legal-context-uk.html": {
-   "bytes": 156171,
-   "sha256": "f61b6127b968cb13b6613af12a2b90db15e2e8f342d439733bc5d94dbcf41e32",
+   "bytes": 156447,
+   "sha256": "c89812332d6f4bc97a328875179370627e750aa1879bbf15b07294f4c34459f2",
    "cache_control": "no-cache"
   },
   "enquiry-es.html": {
@@ -786,8 +786,8 @@
    "cache_control": "no-cache"
   },
   "legal-context-de.html": {
-   "bytes": 151532,
-   "sha256": "d809dc969cc111dd2dfdd7bf2a920512c0c4f0ae2767a23c86b382b6f2a0fe42",
+   "bytes": 151797,
+   "sha256": "a8307dbbad16e1501046889186f6730abc908191b2175692374df75242754644",
    "cache_control": "no-cache"
   },
   "enquiry-uk.html": {
@@ -796,8 +796,8 @@
    "cache_control": "no-cache"
   },
   "legal-context-es.html": {
-   "bytes": 151697,
-   "sha256": "e0adef6b713a5792a93f80f502205dbc5239377b9dac54f72699471ee05a4550",
+   "bytes": 151941,
+   "sha256": "6b9a83bbb227ea4fde726204b589ffd45a08938e08e1cb4446e94ee5a6048358",
    "cache_control": "no-cache"
   },
   "enquiry-fr.html": {
@@ -806,8 +806,8 @@
    "cache_control": "no-cache"
   },
   "legal-context-fr.html": {
-   "bytes": 151752,
-   "sha256": "34ff7523f3b5c780affe6f0313fce8c1556aa8fceff4bc2aad7e053c9f4c20c0",
+   "bytes": 152027,
+   "sha256": "9fd82d2c5f2570518ddeccd0a813306ee9418ab7bfeddcb5b7abd4d4974ef412",
    "cache_control": "no-cache"
   },
   "news.html": {
@@ -816,8 +816,8 @@
    "cache_control": "no-cache"
   },
   "legal-context.html": {
-   "bytes": 151027,
-   "sha256": "04a3eb0274d7d2721ef0fd04a6dcc229c1cdbb6b68fb5046ab37f09c7d004f0c",
+   "bytes": 151178,
+   "sha256": "7e64b8b62daa13dc52343ccb67abb60db3e411428fad6fedc93bf16ec916f820",
    "cache_control": "no-cache"
   },
   "news-de.html": {
@@ -904,6 +904,16 @@
    "bytes": 54306,
    "sha256": "be5d506ee91db2e4a8c33ab56d77989f9db12decc1db3d389ecd416ab7b17ecb",
    "cache_control": null
+  },
+  "judges-library-uk.html": {
+   "bytes": 211846,
+   "sha256": "0319a5faaaf5219da68e08dad5a251d50b773b6502f3d4a89108f932115fb5aa",
+   "cache_control": "no-cache"
+  },
+  "judges-library.html": {
+   "bytes": 191472,
+   "sha256": "dc2aff5c890cfebdd809f6cf2d9c08fcf83de0a13d44b623595ea0252283a4ed",
+   "cache_control": "no-cache"
   }
  }
 }
